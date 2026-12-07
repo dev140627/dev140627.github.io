@@ -475,7 +475,7 @@ h2 { font-family: var(--display); font-weight: 400; font-size: clamp(40px, 6vw, 
   padding: 10px 18px; border: 1.5px solid var(--ink); border-radius: 999px;
   transition: background .25s ease, color .25s ease;
 }
-.cert-link:hover { background: var(--ink); color: var(--violet); }
+.cert-link:hover { background: var(--ink); color: var(--c, var(--violet)); } /* --c: the card's colour */
 .cert-link span { display: inline-block; transition: transform .25s ease; }
 .cert-link:hover span { transform: translate(2px, -2px); }
 
